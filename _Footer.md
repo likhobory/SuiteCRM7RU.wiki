@@ -1,0 +1,1 @@
+Детальное описание SuiteCRM содержится в [Руководстве пользователя и администратора](https://github.com/likhobory/SuiteCRM7RU/blob/ver.7.8/DOCS/Russian_Rapira_Application_Guide_for_SuiteCRM.pdf?raw=true).
