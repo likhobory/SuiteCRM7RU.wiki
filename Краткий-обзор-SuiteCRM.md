@@ -27,7 +27,7 @@ SugarCRM Inc. с самых первых своих версий и вплоть
 Дополнительные модули SuiteCRM от сторонних разработчиков: 
 
 •	 SecuritySuite (Группы пользователей)  
-•	 Google Maps (Карты Google) 
+•	 Google Maps (Карты Google)  
 •	 SweetCalc (Вычисляемые поля для модуля "Процессы") 
 
 
